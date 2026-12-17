@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-16T21:16:16.902140+00:00",
+  "checked_at": "2026-12-17T06:13:54.143946+00:00",
   "country": "US",
   "scope": "cloud",
   "geo_method": "Cloudflare country code only; no IP retained",
-  "valid_until": "2026-12-17T21:16:16.902140+00:00",
+  "valid_until": "2026-12-18T06:13:54.143946+00:00",
   "counts": {
     "available": 0,
     "restricted": 21,
@@ -21,7 +21,7 @@
           "url": "https://tv.cctv.com/live/cctv1/",
           "final_url": "https://tv.cctv.com/live/cctv1/",
           "http_status": 200,
-          "sha256": "291c52d5cd5a20fb0fe86ff95aa9beb92d539d4ff0a514ee247ed9f61dc77912"
+          "sha256": "f66a621043a0bf002975983125ffd14108b66b2ea2ed7763ba9690ab92368824"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -46,7 +46,7 @@
           "url": "https://tv.cctv.com/live/cctv2/",
           "final_url": "https://tv.cctv.com/live/cctv2/",
           "http_status": 200,
-          "sha256": "7e7e7bbc96111a7f3cbcd476497b8ac793bdc87a57554125cb1261f5da0401d3"
+          "sha256": "3d0ee91b0cbdad18919b2d2d398e4b37c3f23c29b391f74d00c393078c7a77a6"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -71,7 +71,7 @@
           "url": "https://tv.cctv.com/live/cctv3/",
           "final_url": "https://tv.cctv.com/live/cctv3/",
           "http_status": 200,
-          "sha256": "fce8e7389d82b4d5defe5b920ac9c4691ae26aebfad9b514e0b161088ddd421c"
+          "sha256": "2963ae3dbd51bfd05a006b47f864001cae41e5cbab86b78428ec747398dad96a"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -96,7 +96,7 @@
           "url": "https://tv.cctv.com/live/cctv4/",
           "final_url": "https://tv.cctv.com/live/cctv4/",
           "http_status": 200,
-          "sha256": "84890d65585317ecca2d6223d2afde2db2a7ac0b4a531f3f96cdbcc9d0927fab"
+          "sha256": "eb6c2f9416c9302469cfa1aa7ba49f86a9db0a84728c979ef5f0416052fd9ec6"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -121,7 +121,7 @@
           "url": "https://tv.cctv.com/live/cctv5/",
           "final_url": "https://tv.cctv.com/live/cctv5/",
           "http_status": 200,
-          "sha256": "41bff2a79ead801587cc851d6c6b93d9071ba2aa560cb187a0b05ed00328559a"
+          "sha256": "a1aa416a03f9c7e39b9fdddf4601dfa525ccea7278b9da4aed6bd1b6820c150e"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -146,7 +146,7 @@
           "url": "https://tv.cctv.com/live/cctv6/",
           "final_url": "https://tv.cctv.com/live/cctv6/",
           "http_status": 200,
-          "sha256": "5d7aa1e8f374050d9e342eaa8706b163240cc066cc344309fe6055daa6712718"
+          "sha256": "ef8c1bae69768a779fb1311bd5ae5d5830e59a17b4c1cd917ef15747fe38fc82"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -171,7 +171,7 @@
           "url": "https://tv.cctv.com/live/cctv7/",
           "final_url": "https://tv.cctv.com/live/cctv7/",
           "http_status": 200,
-          "sha256": "887370fd9b186c7a8433118256948077e8c7f048e1d329cda2b5888692c9a03a"
+          "sha256": "c29db889b03544080ad8b0d663a67b4172ac28d007b53be65135ca5ecc136619"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -196,7 +196,7 @@
           "url": "https://tv.cctv.com/live/cctv8/",
           "final_url": "https://tv.cctv.com/live/cctv8/",
           "http_status": 200,
-          "sha256": "625cbb23459c6403ec1e1339d40da9984defddc064bd465887c4c0f66596e67d"
+          "sha256": "b6c73e7c93955e197ba9cc183391c4fd1ebc2853eb34c5c5d86af86a59b336d7"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -221,7 +221,7 @@
           "url": "https://tv.cctv.com/live/cctvjilu/",
           "final_url": "https://tv.cctv.com/live/cctvjilu/",
           "http_status": 200,
-          "sha256": "8a8c589e0e3e15e9a280bb57398f8d8d683025f54376f351a656ed21c13d446a"
+          "sha256": "c638e0d0eabf2b266b908acbad1234472ab67d8088c0db4a34f653670761c9e0"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -246,7 +246,7 @@
           "url": "https://tv.cctv.com/live/cctv10/",
           "final_url": "https://tv.cctv.com/live/cctv10/",
           "http_status": 200,
-          "sha256": "5f3d496a2550a7ab517b8b58ec989d75c0962659fe930dc9a409e689794db1fe"
+          "sha256": "17f6d1080799702b3b0934c726432f209e094aa845e78e04d076cab222ac2fb5"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -271,7 +271,7 @@
           "url": "https://tv.cctv.com/live/cctv11/",
           "final_url": "https://tv.cctv.com/live/cctv11/",
           "http_status": 200,
-          "sha256": "4db49748e95f50b6aef76ce057fefb40ceb24967c903c345becbb81982a2b55d"
+          "sha256": "38f0a1b8b63a3eb063983b4227f21066073b8ab40ee8dd2eea0a7b8e699904cd"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -296,7 +296,7 @@
           "url": "https://tv.cctv.com/live/cctv12/",
           "final_url": "https://tv.cctv.com/live/cctv12/",
           "http_status": 200,
-          "sha256": "774a90aa9f00d053d22bdd426350d53bda90934245c6732958cffe0dd410384e"
+          "sha256": "f0a510f3f92cdb831566d710b3172560c64b7866dfdc62963e439aec0822c181"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -321,7 +321,7 @@
           "url": "https://tv.cctv.com/live/cctv13/",
           "final_url": "https://tv.cctv.com/live/cctv13/",
           "http_status": 200,
-          "sha256": "d38880f7ae079950bca995fbf76318b43d9ca983336d64dbdaac2a3565a234fb"
+          "sha256": "c8622db9b6314daeb0ca7d2f9f4256a7d4b5cd191d6f1879907d4eb556d1d7ed"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -346,7 +346,7 @@
           "url": "https://tv.cctv.com/live/cctvchild/",
           "final_url": "https://tv.cctv.com/live/cctvchild/",
           "http_status": 200,
-          "sha256": "e8da87cf8a039e6dad02a0f232b679b9a7805da9724d170292d003cd585b4d25"
+          "sha256": "8dda08f64eb086fd008184908092b949ca40d4d1ca3b4c3bbdd12a252d202f0a"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -371,7 +371,7 @@
           "url": "https://tv.cctv.com/live/cctv15/",
           "final_url": "https://tv.cctv.com/live/cctv15/",
           "http_status": 200,
-          "sha256": "bb7ac74a50135deaaec2839261934332e3b71b2990df71678ffa8474185c2ff3"
+          "sha256": "9a62f92c6b0efaed5c3fa5a0835f493ca7eaa95cec1bdf52c94b63c473d34a7c"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -396,7 +396,7 @@
           "url": "https://tv.cctv.com/live/cctv16/",
           "final_url": "https://tv.cctv.com/live/cctv16/",
           "http_status": 200,
-          "sha256": "bb06f6177871450dd2af6737eba5be9fe808bbe79d47670973d3e4874fcfe7de"
+          "sha256": "2ce3155d6126a455466f1c68b46c6231eafa7bb1d10b3c7a30c2fb6c96d7b44f"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -421,7 +421,7 @@
           "url": "https://tv.cctv.com/live/cctv17/",
           "final_url": "https://tv.cctv.com/live/cctv17/",
           "http_status": 200,
-          "sha256": "5987541a3c91f3243b1616b0be48329157d375edc038dea46590425efc583941"
+          "sha256": "690c605350e8314f81fd559e92452b12a90cfb2b9afcc2ec23fc9daa50cf1b67"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -446,7 +446,7 @@
           "url": "https://tv.cctv.com/live/cctv5plus",
           "final_url": "https://tv.cctv.com/live/cctv5plus/",
           "http_status": 200,
-          "sha256": "96ee44023ba8f4cfc21b68f162084c7a3bf823c9dfe9143d91a1a41b5e1e2767"
+          "sha256": "d181e5b13290cb747969cc928469ca95be2369b45d34a3de371c34f33fe9cec0"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -471,7 +471,7 @@
           "url": "https://tv.cctv.com/live/cctveurope/index.shtml",
           "final_url": "https://tv.cctv.com/live/cctveurope/index.shtml",
           "http_status": 200,
-          "sha256": "e9784bfeb035a68acf7bb29af191c9b97b84fb81dc4df1a742ee11c17bf47528"
+          "sha256": "8e2371e4a33c279d2e4742d81e8e71e37b6799309c0400fc16c60e8c0f29355c"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -496,7 +496,7 @@
           "url": "https://tv.cctv.com/live/cctvamerica/",
           "final_url": "https://tv.cctv.com/live/cctvamerica/",
           "http_status": 200,
-          "sha256": "4f38af8e741e711c07319c5f2442d6ebb78f4eb6ee03cb0eb526ef3cf3496841"
+          "sha256": "08e592dd378707c96efebed97f39156d7ea083a855bacd491b2e633a8fc2e2d4"
         },
         {
           "url": "https://api.live.cntv.cn/livestatic/zs/livestatic_config/pcweb/version.json",
@@ -521,7 +521,7 @@
           "url": "https://www.mgtv.com/live-new",
           "final_url": "https://www.mgtv.com/live-new",
           "http_status": 200,
-          "sha256": "a1a87baeaff086df30531cc1af93c49e984b1c41f49dd1ca5f9e91ebab6f0755"
+          "sha256": "a340e64641592e0aac3b8559f758b854953fa743d3d83bf7c499f8795b2f2433"
         }
       ],
       "country": "US",
@@ -578,7 +578,7 @@
           "url": "https://live.kankanews.com/huikan",
           "final_url": "https://live.kankanews.com/huikan",
           "http_status": 200,
-          "sha256": "e3a3230e23b513a9ce076577abf0b7ccea8bd14b458597873c7bd8b53812b7ff"
+          "sha256": "a6a93f6cf33a57ca33a7dd2469e8805f7a8073ab96becbac26597c41f3642093"
         }
       ],
       "country": "US",
@@ -597,7 +597,7 @@
           "url": "https://www.brtn.cn/btv/btvsy_index",
           "final_url": "https://www.btime.com/btv/btvsy_index",
           "http_status": 200,
-          "sha256": "ee0f2e319d653a40d1884fe33da4a2dbf43961958670f2df9019e16d5edda938"
+          "sha256": "78dc880e43b56b41da5f5bc7a83847b42a2a6b73349fbe855d2d80f542eb2544"
         }
       ],
       "country": "US",
@@ -684,7 +684,7 @@
           "url": "https://news.hbtv.com.cn/app/tv/431",
           "final_url": "https://news.hbtv.com.cn/app/tv/431",
           "http_status": 200,
-          "sha256": "1635f1c0c67fa2fb8543c53fe54ff05570c2a07a39b88b726ff8a4f881617a0d"
+          "sha256": "c20bb8112ebf70e9976c076b54f1bb95684067775f46588d06781a7739826472"
         }
       ],
       "country": "US",
@@ -712,7 +712,7 @@
       "evidence": [],
       "country": "US",
       "aptv_playback": "未验证",
-      "reason": "连接超时"
+      "reason": "HTTP 405（不能仅据此判断地域限制）"
     },
     {
       "id": "Anhui.cn",
@@ -720,10 +720,18 @@
       "group": "省级及主要卫视",
       "official_page": "https://www.ahtv.cn/",
       "status": "unverified",
-      "evidence": [],
+      "evidence": [
+        {
+          "url": "https://www.ahtv.cn/",
+          "final_url": "https://www.ahtv.cn/",
+          "http_status": 200,
+          "sha256": "f3d1dcbbbc2a509ba48787fa0b3dc129d1035327f4a54b15b279fbe3564a9646"
+        }
+      ],
       "country": "US",
       "aptv_playback": "未验证",
-      "reason": "连接超时"
+      "page_accessible": true,
+      "reason": "官方入口初查超时；未确认直连 HLS"
     }
   ]
 }
